@@ -1,0 +1,8 @@
+build/
+dist/
+data/
+pengumpulan/
+nbproject/private/
+*.db
+*.log
+*.tmp
